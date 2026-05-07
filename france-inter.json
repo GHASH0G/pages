@@ -1,0 +1,6 @@
+{
+  "name": "France Inter",
+  "streamUrl": "https://stream.radiofrance.fr/franceinter/franceinter.m3u8?id=radiofranceBose",
+  "streamType": "liveRadio",
+  "isRealtime": true
+}
